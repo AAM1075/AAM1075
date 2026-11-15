@@ -13,4 +13,4 @@ C#, Python, Arduino, Godot, Unity, Git, Windows, Linux
 
 ## Current Projects
 - **[BorealOS](https://github.com/AAM1075/BorealOS):** Hobbyist OS for learning x64 OS development.
-- **[BorealOS](https://github.com/AAM1075/PlutoDX):** 486DX SoM based minicomputer for Windows 9x and DOS.
+- **[PlutoDX](https://github.com/AAM1075/PlutoDX):** 486DX SoM based minicomputer for Windows 9x and DOS.
