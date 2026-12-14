@@ -6,8 +6,8 @@ I can be reached via the email on my profile.
 <br/>
 
 ## Skills & Tools
-[![My Skills](https://skillicons.dev/icons?i=cs,python,arduino,godot,unity,git,windows,linux)](https://skillicons.dev)  
-C#, Python, Arduino, Godot, Unity, Git, Windows, Linux  
+[![My Skills](https://skillicons.dev/icons?i=cs,c,cpp,python,godot,git,windows,linux)](https://skillicons.dev)  
+C#, C/C++, Python, Godot, Git, Windows, Linux  
 
 <br/>
 
